@@ -1,7 +1,7 @@
 {
   "name": "C6 Premium Simulator",
   "short_name": "C6 Premium",
-  "description": "Marine Engineer Board Review — OIC Engineering Watch Exam Simulator",
+  "description": "Marine Engineer Board Review \u2014 OIC Engineering Watch Exam Simulator",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -9,52 +9,55 @@
   "theme_color": "#0f172a",
   "background_color": "#0f172a",
   "lang": "en",
-  "categories": ["education", "utilities"],
+  "categories": [
+    "education",
+    "utilities"
+  ],
   "icons": [
     {
-      "src": "icons/icon-72.png",
+      "src": "icon-72.png",
       "sizes": "72x72",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icons/icon-96.png",
+      "src": "icon-96.png",
       "sizes": "96x96",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icons/icon-128.png",
+      "src": "icon-128.png",
       "sizes": "128x128",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icons/icon-144.png",
+      "src": "icon-144.png",
       "sizes": "144x144",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icons/icon-152.png",
+      "src": "icon-152.png",
       "sizes": "152x152",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icons/icon-192.png",
+      "src": "icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "icons/icon-384.png",
+      "src": "icon-384.png",
       "sizes": "384x384",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icons/icon-512.png",
+      "src": "icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
@@ -67,14 +70,24 @@
       "short_name": "Exam",
       "description": "Jump straight into exam mode",
       "url": "./index.html#exam",
-      "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96" }]
+      "icons": [
+        {
+          "src": "icon-96.png",
+          "sizes": "96x96"
+        }
+      ]
     },
     {
       "name": "Study Mode",
       "short_name": "Study",
       "description": "Browse questions with explanations",
       "url": "./index.html#study",
-      "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96" }]
+      "icons": [
+        {
+          "src": "icon-96.png",
+          "sizes": "96x96"
+        }
+      ]
     }
   ]
 }
